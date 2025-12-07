@@ -1,0 +1,7 @@
+runtime: custom
+env: flex
+service: brailley-7wrnajcp3nvabhfs1doa
+
+env_variables:
+  #Flag value
+  CTF_FLAG:  'CURTIN_CTF{fake_flag}'
